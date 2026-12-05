@@ -16,4 +16,4 @@ git add filename is used to add a file in the satgeing area(is not commited yet)
 git log will tell me the history of all the commits we have done till now
 git coomit "message" also havw to specify what changes we did 
 
-this is faltu ka messageßdcdcdjcdwjcdwjcdwjcnjwscw
+git diff lets us check the diff in my current work and the previously saved work i had done
