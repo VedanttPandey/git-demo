@@ -17,3 +17,5 @@ git log will tell me the history of all the commits we have done till now
 git coomit "message" also havw to specify what changes we did 
 
 git diff lets us check the diff in my current work and the previously saved work i had done
+
+git rm --cached filename -> to delete any file from git direc
