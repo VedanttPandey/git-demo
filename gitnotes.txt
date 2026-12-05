@@ -20,3 +20,16 @@ git diff lets us check the diff in my current work and the previously saved work
 
 git rm --cached filename -> to delete any file from git direc
 git clone is used to copy a code from public repo(github) to our local repo 
+
+{
+    not related to git
+    mkdir to make a new directory 
+    ex-> mkdir vedant
+    cd vedant (change directory -> go to vedwnt)
+     ls-> list all files in this direc
+    echo "# course demo" >> README.MD {command to create a new file}
+
+}
+
+git remote add origin ... to connetc local and remote
+git push -u origin main.... pushesh the main branch ka code 
