@@ -1,0 +1,19 @@
+this contains some git knowledge 
+
+
+so git is basicall a verison control mean it tracks or code , changes we do and etc etc
+
+thr r some type like local(saves in our local macine) , centralized(have a public repo) , distrubuted(main)(saves in local also in public)
+
+git init , to initialize a git rerpo
+git status to check the stauts of what r we doing
+
+stage is the thing that keeps tracks of the files we want git to 
+
+
+git add filename is used to add a file in the satgeing area(is not commited yet)
+
+git log will tell me the history of all the commits we have done till now
+git coomit "message" also havw to specify what changes we did 
+
+this is faltu ka messageßdcdcdjcdwjcdwjcdwjcnjwscw
