@@ -42,3 +42,9 @@ otherwise use lightweight tag
 git show will gives the details of that tagged version
 have to push tag also 
 git clone url (to clone a public repo in my local macihne)
+
+git checkout/switch -b branchname (creates a new branch so that smn can do their work woithpu disrupting the main code)
+then to switch from one to another branch just use git checkout name 
+git branch shows all branch
+git branch -d name (deletes a branch with name name  )
+git merge branchname (this will merge branchname to current main / master branch)
