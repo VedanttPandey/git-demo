@@ -38,3 +38,7 @@ git remote -v (tells us about the remote repo )
 git tag gives all the tags that we have used in my project till now 
 two tyoes one is annotated tag(if we want to give the detils aboutt the person who coomis or user details then use this)
 otherwise use lightweight tag
+
+git show will gives the details of that tagged version
+have to push tag also 
+git clone url (to clone a public repo in my local macihne)
