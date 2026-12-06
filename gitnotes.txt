@@ -33,3 +33,8 @@ git clone is used to copy a code from public repo(github) to our local repo
 
 git remote add origin ... to connetc local and remote
 git push -u origin main.... pushesh the main branch ka code 
+
+git remote -v (tells us about the remote repo )
+git tag gives all the tags that we have used in my project till now 
+two tyoes one is annotated tag(if we want to give the detils aboutt the person who coomis or user details then use this)
+otherwise use lightweight tag
